@@ -1,0 +1,44 @@
+header {
+    background-color: #7f9aac;
+    padding: 20px;
+    text-align: center;
+  }
+  
+  header h1 {
+    color: white;
+  }
+  
+  #about p {
+    color: #5e2121;
+    line-height: 1.6;
+    max-width: 600px;
+    margin: auto;
+    text-align: center;
+  }
+  
+  #contact ul {
+    list-style: none;
+    padding: 0;
+    text-align: center;
+  }
+  
+  #contact li {
+    margin: 10px 0;
+    font-size: 1.1;
+  }
+  
+  button {
+    background-color: #304a3b;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1;
+    transition: background-color 5, box-shadow 5;
+  }
+  
+  button:hover {
+    background-color: #cceada;
+    box-shadow: 0 4px 8px gray;
+  }
+  
